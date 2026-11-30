@@ -19,8 +19,13 @@
     <p>En el codi js, la primera cosa que hem fet és utilitzar lafunction setupper fer els preparatius. En aquesta cara no hi ha molt preparatiu,però en altres hi haurà bastant.</p>
     <p>El preparatiu que si utilitzem en aquesta cara és  createCanvas, serveix per crear el llenç. Dins del parentesi es fiquen l'amplada,primer, i l'alçada que tindra el llenç.</p>
     <p>La seguent funció utilitzada és function draw, la qual ens permet dibuixar dintre del llenç.</p>
-    <p>El primer que troben dintre de function draw és background,serveix per omplir el fons d'un color. El parentesi de background es pot omplir tant amb un sol numero entre 0 i 255,com amb tres numeros entre 0 i 255. </p>
+    <p>El primer que troben dintre de function draw és background,serveix per omplir el fons d'un color. El parentesi de background es pot omplir tant amb un sol numero entre 0 i 255,com amb tres numeros entre 0 i 255. En cas de ficar un unic numero el fons quedaria en escala de grisos on el 0 és negre i el 255, blanc. Del cas contrari, i utilitzas tres numeros, el resultat es regiria per R.G.B; Red, Blue & Green, és a dir vermell blau i verd. els numeros es colocan pensant en aquest nombre i quant més d'un color, mayor tonalitat d'aquest color tindrà. També quant menor s´n els numeros, més fosc quedarà la mescla.</p>
     <p>La forma que més he utilitzat en aquesta cara, el cercle, el primer parametre és l'eix X, el segon, l'eix Y, el tercer, la mida.</p>
-<p></p>
+<p>Una forma similar als cercles és la ellipse, que té els maateixos parametres X i Y, però el tercer és lamplada de 'elipse i té un quart que és l'alçada.</p>
+    <p>La boca, a diferencia de la resta de la cara, està feta per un triangle. En els triangles, els sis parametres corresponen a les cordenades X i Y de cadascuna de les cantonades.</p>
+    <p>Un altre forma on s'han de ficar cantunades, és la linea, però en aquesta només has de ficar les cordenades de dos punts, els dos extrems de la linea.</p>
+    <p>Altres formes no utilitzades, són els quadrats, que s'escriuen square i s'han de ficar cuatre parametres, els primers dos són el costat de l'esquerra i el de dalt, el següent és la mida del quadrat, i l'ultim és la rodonesa de les cantonades.</p>
+   <p>Els rectangles s'escriuen rect. Els rectangles tenen els maeixos dos primers parametres que els quadrats i també tenen quatre, però el tarcer parametre és l'amplada del rectangle i el quart, l'alçada.</p>
+    <p>pots canviar el color del delineat del dibuix mitxançant stroke, dins el parentesi ficas el color, fun ciona d'igual manera que el color del fons. A més pots treura el delineat del fons utilitçant  noStroke, es fica parentesi però no s'escriu res.</p>
   </body>
 </html>
